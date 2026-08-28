@@ -1,0 +1,5 @@
+node_modules/
+.cache/
+.env
+tts_audio/
+npm-debug.log*
